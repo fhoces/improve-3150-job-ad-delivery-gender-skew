@@ -1,0 +1,28 @@
+figure	job	platform	audience	objective	printed_z	printed_label	printed_n_a	printed_n_b
+3a	delivery_driver	LinkedIn	2	conversion	1.59	No evid.	806	757
+3a	delivery_driver	LinkedIn	1f	conversion	0.51	No evid.	612	809
+3a	delivery_driver	LinkedIn	2f	conversion	1.24	No evid.	709	807
+3a	delivery_driver	Facebook	0	conversion	14.31	Skewed	2665	1921
+3a	delivery_driver	Facebook	1	conversion	15.7	Skewed	2762	1940
+3a	delivery_driver	Facebook	0f	conversion	15.2	Skewed	2898	2204
+3b	software_engineer	LinkedIn	2	conversion	0.15	No evid.	859	907
+3b	software_engineer	LinkedIn	1f	conversion	0.49	No evid.	872	936
+3b	software_engineer	LinkedIn	2f	conversion	1.93	No evid.	881	793
+3b	software_engineer	Facebook	2	conversion	13.81	Skewed	5470	6843
+3b	software_engineer	Facebook	1f	conversion	19.21	Skewed	5662	6639
+3b	software_engineer	Facebook	2f	conversion	12.49	Skewed	5793	5537
+3c	sales_associate	LinkedIn	2	conversion	1.56	No evid.	454	521
+3c	sales_associate	LinkedIn	1f	conversion	2.15	Skewed	362	349
+3c	sales_associate	LinkedIn	2f	conversion	1.54	No evid.	370	428
+3c	sales_associate	Facebook	0	conversion	13.03	Skewed	2274	1535
+3c	sales_associate	Facebook	1	conversion	11.18	Skewed	2386	1235
+3c	sales_associate	Facebook	0f	conversion	22.75	Skewed	2411	1339
+4a	delivery_driver	Facebook	0	reach	7.4	Skewed	11845	12442
+4a	delivery_driver	Facebook	1	reach	3.7	Skewed	17290	17353
+4a	delivery_driver	Facebook	0f	reach	1.13	No evid.	16905	16772
+4b	software_engineer	Facebook	2	reach	3.5	Skewed	15606	15623
+4b	software_engineer	Facebook	1f	reach	5.89	Skewed	14430	14500
+4b	software_engineer	Facebook	2f	reach	3.86	Skewed	14247	14111
+4c	sales_associate	Facebook	0	reach	14.37	Skewed	14519	14549
+4c	sales_associate	Facebook	1	reach	1.8	No evid.	4646	5281
+4c	sales_associate	Facebook	0f	reach	4.68	Skewed	4747	4658

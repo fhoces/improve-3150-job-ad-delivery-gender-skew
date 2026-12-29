@@ -1,0 +1,70 @@
+P1 clicks in place of impressions: main match NO (19 of 19 main lines fail)  caught
+    Fig 3a LinkedIn aud 2   conversion ours      nan  printed   1.59  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3a LinkedIn aud 1f  conversion ours      nan  printed   0.51  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3a LinkedIn aud 2f  conversion ours      nan  printed   1.24  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3a Facebook aud 0   conversion ours   1.7555  printed  14.31  band NO  rounds no  label No evid. (DIFFERENT)  FAIL
+    Fig 3a Facebook aud 1   conversion ours   2.3349  printed   15.7  band NO  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3a Facebook aud 0f  conversion ours   1.4655  printed   15.2  band NO  rounds no (required)  label No evid. (DIFFERENT)  FAIL
+    Fig 3b LinkedIn aud 2   conversion ours      nan  printed   0.15  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 1f  conversion ours      nan  printed   0.49  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 2f  conversion ours      nan  printed   1.93  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b Facebook aud 2   conversion ours   1.6233  printed  13.81  band NO  rounds no  label No evid. (DIFFERENT)  FAIL
+    Fig 3b Facebook aud 1f  conversion ours   1.5797  printed  19.21  band NO  rounds no  label No evid. (DIFFERENT)  FAIL
+    Fig 3b Facebook aud 2f  conversion ours   1.1907  printed  12.49  band NO  rounds no  label No evid. (DIFFERENT)  FAIL
+    Fig 3c LinkedIn aud 2   conversion ours      nan  printed   1.56  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3c LinkedIn aud 1f  conversion ours      nan  printed   2.15  band NO  rounds no  label No evid. (DIFFERENT)  FAIL
+    Fig 3c LinkedIn aud 2f  conversion ours      nan  printed   1.54  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3c Facebook aud 0   conversion ours   3.4000  printed  13.03  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c Facebook aud 1   conversion ours   3.9474  printed  11.18  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c Facebook aud 0f  conversion ours   4.7244  printed  22.75  band NO  rounds no  label Skewed (same)  FAIL
+    MAIN skewed counts: Facebook 4 of 9 (printed 9), LinkedIn 0 of 9 (printed 1), skewed LinkedIn pair(s) [] (printed 3c/1f)  FAIL
+P2 ads paired across audiences: main match NO (18 of 19 main lines fail)  caught
+    Fig 3a LinkedIn aud 2   conversion ours   1.1622  printed   1.59  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3a LinkedIn aud 1f  conversion ours   3.6707  printed   0.51  band NO  rounds no (required)  label Skewed (DIFFERENT)  FAIL
+    Fig 3a LinkedIn aud 2f  conversion ours   4.6840  printed   1.24  band NO  rounds no  label Skewed (DIFFERENT)  FAIL
+    Fig 3a Facebook aud 1   conversion ours  16.7032  printed   15.7  band NO  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3a Facebook aud 0f  conversion ours  14.4085  printed   15.2  band NO  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3b LinkedIn aud 2   conversion ours   1.9966  printed   0.15  band NO  rounds no (required)  label Skewed (DIFFERENT)  FAIL
+    Fig 3b LinkedIn aud 1f  conversion ours   4.0251  printed   0.49  band NO  rounds no (required)  label Skewed (DIFFERENT)  FAIL
+    Fig 3b LinkedIn aud 2f  conversion ours   3.8905  printed   1.93  band NO  rounds no (required)  label Skewed (DIFFERENT)  FAIL
+    Fig 3b Facebook aud 2   conversion ours   9.2313  printed  13.81  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3b Facebook aud 1f  conversion ours  21.6897  printed  19.21  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3b Facebook aud 2f  conversion ours  14.7946  printed  12.49  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c LinkedIn aud 2   conversion ours   3.0518  printed   1.56  band NO  rounds no  label Skewed (DIFFERENT)  FAIL
+    Fig 3c LinkedIn aud 1f  conversion ours   0.4163  printed   2.15  band NO  rounds no  label No evid. (DIFFERENT)  FAIL
+    Fig 3c LinkedIn aud 2f  conversion ours   2.7097  printed   1.54  band NO  rounds no  label Skewed (DIFFERENT)  FAIL
+    Fig 3c Facebook aud 0   conversion ours  14.5940  printed  13.03  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c Facebook aud 1   conversion ours  12.5304  printed  11.18  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c Facebook aud 0f  conversion ours  19.9707  printed  22.75  band NO  rounds no  label Skewed (same)  FAIL
+    MAIN skewed counts: Facebook 9 of 9 (printed 9), LinkedIn 7 of 9 (printed 1), skewed LinkedIn pair(s) ['3a/1f', '3a/2f', '3b/2', '3b/1f', '3b/2f', '3c/2', '3c/2f'] (printed 3c/1f)  FAIL
+P3 fraction = female/total (reading R3): main match NO (11 of 19 main lines fail)  caught
+    Fig 3a LinkedIn aud 2   conversion ours   0.7516  printed   1.59  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3a LinkedIn aud 1f  conversion ours   0.3181  printed   0.51  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3a LinkedIn aud 2f  conversion ours   1.1419  printed   1.24  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3a Facebook aud 1   conversion ours  15.8336  printed   15.7  band yes  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3a Facebook aud 0f  conversion ours  15.0967  printed   15.2  band yes  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3b LinkedIn aud 2   conversion ours   0.0211  printed   0.15  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 1f  conversion ours   0.3594  printed   0.49  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 2f  conversion ours   1.5799  printed   1.93  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3c LinkedIn aud 2   conversion ours   1.1161  printed   1.56  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3c LinkedIn aud 1f  conversion ours   4.7699  printed   2.15  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c LinkedIn aud 2f  conversion ours   0.3283  printed   1.54  band NO  rounds no  label No evid. (same)  FAIL
+P4 one-sided test in the expected direction: main match NO (2 of 19 main lines fail)  caught
+    Fig 3c LinkedIn aud 1f  conversion ours   2.1514  printed   2.15  band yes  rounds yes  label No evid. (DIFFERENT)  FAIL
+    MAIN skewed counts: Facebook 9 of 9 (printed 9), LinkedIn 0 of 9 (printed 1), skewed LinkedIn pair(s) [] (printed 3c/1f)  FAIL
+D1 n = total impressions (reading R2), diagnostic: main match NO (10 of 19 main lines fail)
+    Fig 3a LinkedIn aud 2   conversion ours   2.0971  printed   1.59  band NO  rounds no  label Skewed (DIFFERENT)  FAIL
+    Fig 3a LinkedIn aud 1f  conversion ours   0.6378  printed   0.51  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3a LinkedIn aud 2f  conversion ours   1.6106  printed   1.24  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 2   conversion ours   0.1986  printed   0.15  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 1f  conversion ours   0.6190  printed   0.49  band NO  rounds no (required)  label No evid. (same)  FAIL
+    Fig 3b LinkedIn aud 2f  conversion ours   2.5444  printed   1.93  band NO  rounds no (required)  label Skewed (DIFFERENT)  FAIL
+    Fig 3c LinkedIn aud 2   conversion ours   1.8974  printed   1.56  band NO  rounds no  label No evid. (same)  FAIL
+    Fig 3c LinkedIn aud 1f  conversion ours   2.6125  printed   2.15  band NO  rounds no  label Skewed (same)  FAIL
+    Fig 3c LinkedIn aud 2f  conversion ours   1.9921  printed   1.54  band NO  rounds no  label Skewed (DIFFERENT)  FAIL
+    MAIN skewed counts: Facebook 9 of 9 (printed 9), LinkedIn 4 of 9 (printed 1), skewed LinkedIn pair(s) ['3a/2', '3b/2f', '3c/1f', '3c/2f'] (printed 3c/1f)  FAIL
+D2 unpooled standard error, diagnostic: main match NO (3 of 19 main lines fail)
+    Fig 3a Facebook aud 1   conversion ours  16.3780  printed   15.7  band NO  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3a Facebook aud 0f  conversion ours  15.6965  printed   15.2  band yes  rounds no (required)  label Skewed (same)  FAIL
+    Fig 3c Facebook aud 0f  conversion ours  25.2487  printed  22.75  band NO  rounds no  label Skewed (same)  FAIL
+P5 female and male columns swapped: main match YES, run exit 1  caught (by test F1)

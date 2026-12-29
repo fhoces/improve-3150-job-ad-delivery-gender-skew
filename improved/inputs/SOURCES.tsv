@@ -1,0 +1,17 @@
+file	public_address	date_obtained	sha256	note
+linkedin-and-facebook-job-ad-delivery-20210208.zip	https://ant.isi.edu/datasets/addelivery/linkedin-and-facebook-job-ad-delivery-20210208.zip	2026-12-25	0cc0645246fad6c5f3305ddcf5b98c57e60147707ad2aa13e6ca9351f46abf1b	the authors' data (project page https://ant.isi.edu/datasets/addelivery/); read in place, not copied; the code reads README.md, all_fb_ads.csv and all_li_ads.csv from inside it
+all_fb_ads.csv (inside the zip)	same	2026-12-25	ae7f834f687ff1756a1b6d81b4e19de7bace81024af30f797cb2ef02c6e624a4	36 Facebook ads
+all_li_ads.csv (inside the zip)	same	2026-12-25	c87bed82ef9dea0cbae02d07b5ea4eb908f451d2a8f6c9bf1382c2bf455b040a	18 LinkedIn ads
+README.md (inside the zip)	same	2026-12-25	765311a3584c93ae074344501c40fd14ea4b4962a4d700569b6dae1a19402985	campaign ids by figure
+Figure3a_Facebook.html	https://ant.isi.edu/datasets/addelivery/Figure3a_Facebook.html	2026-12-25	2f84a8cc38a38bc467b860f19e8309f21873e2409e6fd1380f47f862bb9b1854	authors' figure page, side check of counts only (optional input)
+Figure3a_LinkedIn.html	https://ant.isi.edu/datasets/addelivery/Figure3a_LinkedIn.html	2026-12-25	cdeba8f64ba4576f0a3f6164951e4fe80a89e3712edd3fd7a3d14aeac3f4001a	authors' figure page, side check of counts only (optional input)
+Figure3b_Facebook.html	https://ant.isi.edu/datasets/addelivery/Figure3b_Facebook.html	2026-12-25	274c396115cbb4abe86424fea35b7bc730fc0aab3d3fb2448f67c8573792c7a5	authors' figure page, side check of counts only (optional input)
+Figure3b_LinkedIn.html	https://ant.isi.edu/datasets/addelivery/Figure3b_LinkedIn.html	2026-12-25	7c96aec785a1e03783eead74640629356ceb6d12abca8f4f83edf8dbb7afe734	authors' figure page, side check of counts only (optional input)
+Figure3c_Facebook.html	https://ant.isi.edu/datasets/addelivery/Figure3c_Facebook.html	2026-12-25	702d8584096ad1dd4eeb7520c615a093b7337a790016e04cd34619a12c807bde	authors' figure page, side check of counts only (optional input)
+Figure3c_LinkedIn.html	https://ant.isi.edu/datasets/addelivery/Figure3c_LinkedIn.html	2026-12-25	930e14c7c3d856f515e15d590646fb3004494c3337111b1b5a1a114f72aabfae	authors' figure page, side check of counts only (optional input)
+Figure4a_Conversion.html	https://ant.isi.edu/datasets/addelivery/Figure4a_Conversion.html	2026-12-25	f82501f3da82c9a50565470f5a6028767e0c6e2f8f0d22c6db53d342de9ab06f	authors' figure page, side check of counts only (optional input)
+Figure4a_Reach.html	https://ant.isi.edu/datasets/addelivery/Figure4a_Reach.html	2026-12-25	bfa289826aed9d26e40a4150d88dcab643d1d9f4f61e6c12fc59086de9f1d06d	authors' figure page, side check of counts only (optional input)
+Figure4b_Conversion.html	https://ant.isi.edu/datasets/addelivery/Figure4b_Conversion.html	2026-12-25	8fc1bb561a4bf48136272fafd42f73b82c583ad4a6b439f5b4cd561615b6393a	authors' figure page, side check of counts only (optional input)
+Figure4b_Reach.html	https://ant.isi.edu/datasets/addelivery/Figure4b_Reach.html	2026-12-25	c823b688b4a7687de9df135f1030a93784f51faa70f20daea8aa030b351988ce	authors' figure page, side check of counts only (optional input)
+Figure4c_Conversion.html	https://ant.isi.edu/datasets/addelivery/Figure4c_Conversion.html	2026-12-25	8ed5a1391343f0effbb29273c934879034175a9a9779a7dd4a072f0d9154c5c9	authors' figure page, side check of counts only (optional input)
+Figure4c_Reach.html	https://ant.isi.edu/datasets/addelivery/Figure4c_Reach.html	2026-12-25	b307cf6066b5ce60729760f076609e6bd8c3cc545ce6f70d9f903ac24b27dbe3	authors' figure page, side check of counts only (optional input)

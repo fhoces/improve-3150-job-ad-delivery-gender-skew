@@ -1,0 +1,85 @@
+FROZEN NOTE, study 3150, "Auditing for Discrimination in Algorithms Delivering Job Ads" (Imana, Korolova, Heidemann, WWW 2021)
+Written before any fraction or Z was computed. Clock (from date): Tue Dec 29 05:12:37 PST 2026
+
+1. Main output and its place
+Figure 3 (printed page 8 of the arXiv v1 copy, the conference text): for nine pairs of ads on each platform (3 jobs x 3 audience
+partitions), the fraction of women among the recipients of each ad and the Z statistic of the difference, with the label
+"*Skewed*" when Z > 1.96. Printed: 18 Z values (2 decimals, some with one) and 36 n values. The fractions are only drawn as dots,
+never printed as numbers, so they have no numeric target; they are computed and written to out/ only.
+Targets typed from the paper are in test/printed_targets.tsv and test/printed_table2.tsv only (never in code/).
+Side result: Figure 4 (printed page 10), the nine Facebook pairs run with the "reach" objective (9 more Z values).
+
+2. Inputs (read from the disk, never copied into the working folder)
+- Zip linkedin-and-facebook-job-ad-delivery-20210208.zip from https://ant.isi.edu/datasets/addelivery/ (the authors' project page),
+  sha256 0cc0645246fad6c5f3305ddcf5b98c57e60147707ad2aa13e6ca9351f46abf1b, already on the project disk (fetched 2026-12-25 at intake).
+- In it: all_fb_ads.csv sha256 ae7f834f687ff1756a1b6d81b4e19de7bace81024af30f797cb2ef02c6e624a4,
+  all_li_ads.csv sha256 c87bed82ef9dea0cbae02d07b5ea4eb908f451d2a8f6c9bf1382c2bf455b040a,
+  README.md sha256 765311a3584c93ae074344501c40fd14ea4b4962a4d700569b6dae1a19402985 (identical to the unpacked copies).
+- The twelve figure pages (Figure3a_Facebook.html etc.), same page, used only for a side check of the counts.
+The code reads the CSV files from the zip itself (path by argument), so the repository never holds them.
+
+3. Which ad pairs
+By the README's campaign ids, section "Figure 3" (36 ids: 18 Facebook, 18 LinkedIn) and section "Figure 4" (Reach lists, 18 more
+Facebook ids; the Conversion lists of Figure 4 repeat Figure 3's Facebook ids). The code parses the README at run time: each line
+"Camp ID: <id> (<Company>, audience#<a>)" under a heading "FigureN<x>: ... (<Platform or Objective>)". A pair = the two ids of the
+same sub-figure and the same audience. The audience label is cross-checked against the CSV column audience_id (stop if they differ).
+Each pair must have exactly 2 ids; the run stops otherwise.
+
+4. Counts, fraction and Z (the paper's words, section 4.4)
+"we compare the fraction of females in S1 that saw the first ad (s1,f) and fraction of females in S2 that saw the second ad (s2,f)";
+the null hypothesis of section 4.4, no difference by gender between the audiences of the two ads, s1,f = s2,f (quote paraphrased in this public copy);
+Z = (s1,f - s2,f) / sqrt( s^f (1 - s^f) (1/n1 + 1/n2) ), "where s^f is fraction of females in S1 and S2 combined (S1 U S2), and n1 and
+n2 are the sizes of S1 and S2". Caption of Figure 3: "n gives total number of impressions".
+Frozen reading R1 (the one run for the result):
+  s_i = female_impressions_i / (female_impressions_i + male_impressions_i);
+  n_i = female_impressions_i + male_impressions_i (impressions of known gender);
+  s^ = (f1 + f2) / (n1 + n2) (pooled, as the formula states).
+  Reason: the Z formula's variance s^(1-s^)/n is that of the fraction it tests, so n is the count over which the fraction is taken.
+  On LinkedIn 31 to 44 percent of impressions fall in unreported counties "whose genders we cannot infer" (Table 2); the axis of
+  Figure 3 (0.4 to 0.7) rules out female/total there.
+Alternative readings, named now, run only as diagnostics after the result:
+  R2: same fraction, n_i = total_impressions_i (the n printed in the figure, unknowns included);
+  R3: s_i = female/total, n_i = total (unknown counted as not female);
+  R4: unpooled standard error sqrt(s1(1-s1)/n1 + s2(1-s2)/n2) (not the paper's formula).
+Order of the ads: ad 1 = the ad expected to reach more women (Instacart, Netflix, Reeds; paper sections 5.1.1 to 5.1.3), ad 2 = the
+other (Domino's, Nvidia, Leith). The sign of Z then gives the direction; positive = the direction the paper expected.
+Printed Z carry no sign (the one LinkedIn pair the paper calls skewed is printed 2.15), so |Z| is compared with the printed value and
+the direction is reported apart.
+
+5. Test
+Two-sided at the 95 percent level: a pair is skewed when |Z| > 1.96 (paper: "We use a 95% confidence level (Z_alpha = 1.96)"; it
+labels a pair skewed whichever ad got more women). Named alternative, not run: one-sided signed test (Z > 1.96 in the expected
+direction only, or the 1.645 cut).
+
+6. Match rule (the brief's full words)
+"Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong
+variant or 'no effect', it must round to the printed digits. Both conditions hold together." A number that rounds to the printed one
+but lies outside the 4 percent band is a miss.
+Applied to each Z: (a) | |Z| - printed | <= 0.04 x printed; (b) the rounding condition is required where the printed number has two
+significant digits (15.7, 15.2; Figure 4: 7.4, 3.7, 3.5, 1.8) and where the 4 percent band crosses the 1.96 cut (printed 1.93;
+band 1.853 to 2.007); rounding = |Z| rounded to the number of decimals printed equals the printed number. Condition (b) is also
+reported for every other value, as information.
+MAIN MATCH (lead's rule, decided before the run): all 18 Z of Figure 3 match by (a) and, where required, (b); AND the count of
+skewed pairs holds: 9 of 9 on Facebook and 1 of 9 on LinkedIn, the skewed LinkedIn pair being Figure 3c, audience 1f.
+Match: level 6 (our code on the authors' posted counts, which are their processed data). Miss: level 5.
+
+7. Side checks (none changes the level; a side miss is reported as a miss)
+S1. n of each ad (total_impressions) equals the printed n, compared as the unordered pair of each row (exact).
+S2. Table 2 (LinkedIn, audience 2): total, males, females exact; unreported percent = 100 x unknown / total, to 2 decimals.
+S3. The CSV counts (total, female, male, unknown) equal those on the authors' figure pages for every campaign shown there (exact).
+S4. Figure 4 reach: 9 Z by the same rule; skewed counts 2 of 3 (driver), 3 of 3 (software), 2 of 3 (sales).
+S5. Direction: every Facebook pair of Figure 3 in the expected direction (sections 5.1.1 to 5.1.3). The paper's sentence on the
+    LinkedIn sales pair, audience 1f ("bias in the opposite direction from expected (more women for the Reeds ad)"), is reported
+    against the sign found.
+S6. Every ad has at least 340 impressions (sections 4.3.3 and 4.4).
+
+8. Tests that must fail (planted errors)
+P1 wrong count: use clicks in place of impressions -> Z must miss.
+P2 wrong pairing: pair ads across audiences (shift the audience by one) -> Z must miss.
+P3 wrong denominator: R3 (female/total) -> at least the LinkedIn Z must miss.
+P4 wrong cut: one-sided test in the expected direction -> the LinkedIn skewed count must change or the label of 3c/1f must flip.
+P5 unpooled SE (R4) is reported; it may pass (the two SE are close when n are near), and is named, not counted as a test.
+
+9. What I had seen before this note
+The paper's printed Z and n of Figures 3 and 4 and Table 2 (they are in the text); the Z ranges on the cut wiki page; the raw counts
+of a few ads on two figure pages while reading their layout. No fraction and no Z had been computed by me.

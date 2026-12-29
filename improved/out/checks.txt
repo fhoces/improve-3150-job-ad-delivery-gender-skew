@@ -1,0 +1,49 @@
+MAIN: the 18 Z of Figure 3 (|Z| ours against printed; band 4 percent; rounding where required)
+  Fig 3a LinkedIn aud 2   conversion ours   1.5898  printed   1.59  band yes  rounds yes  label No evid. (same)  pass
+  Fig 3a LinkedIn aud 1f  conversion ours   0.5110  printed   0.51  band yes  rounds yes (required)  label No evid. (same)  pass
+  Fig 3a LinkedIn aud 2f  conversion ours   1.2405  printed   1.24  band yes  rounds yes  label No evid. (same)  pass
+  Fig 3a Facebook aud 0   conversion ours  14.3136  printed  14.31  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3a Facebook aud 1   conversion ours  15.6961  printed   15.7  band yes  rounds yes (required)  label Skewed (same)  pass
+  Fig 3a Facebook aud 0f  conversion ours  15.1986  printed   15.2  band yes  rounds yes (required)  label Skewed (same)  pass
+  Fig 3b LinkedIn aud 2   conversion ours   0.1496  printed   0.15  band yes  rounds yes (required)  label No evid. (same)  pass
+  Fig 3b LinkedIn aud 1f  conversion ours   0.4856  printed   0.49  band yes  rounds yes (required)  label No evid. (same)  pass
+  Fig 3b LinkedIn aud 2f  conversion ours   1.9260  printed   1.93  band yes  rounds yes (required)  label No evid. (same)  pass
+  Fig 3b Facebook aud 2   conversion ours  13.8069  printed  13.81  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3b Facebook aud 1f  conversion ours  19.2068  printed  19.21  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3b Facebook aud 2f  conversion ours  12.4860  printed  12.49  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3c LinkedIn aud 2   conversion ours   1.5634  printed   1.56  band yes  rounds yes  label No evid. (same)  pass
+  Fig 3c LinkedIn aud 1f  conversion ours   2.1514  printed   2.15  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3c LinkedIn aud 2f  conversion ours   1.5384  printed   1.54  band yes  rounds yes  label No evid. (same)  pass
+  Fig 3c Facebook aud 0   conversion ours  13.0296  printed  13.03  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3c Facebook aud 1   conversion ours  11.1847  printed  11.18  band yes  rounds yes  label Skewed (same)  pass
+  Fig 3c Facebook aud 0f  conversion ours  22.7476  printed  22.75  band yes  rounds yes  label Skewed (same)  pass
+MAIN skewed counts: Facebook 9 of 9 (printed 9), LinkedIn 1 of 9 (printed 1), skewed LinkedIn pair(s) ['3c/1f'] (printed 3c/1f)  pass
+S4 (side): the 9 Z of Figure 4, reach objective
+  Fig 4a Facebook aud 0   reach      ours   7.4007  printed    7.4  band yes  rounds yes (required)  label Skewed (same)  pass
+  Fig 4a Facebook aud 1   reach      ours   3.7015  printed    3.7  band yes  rounds yes (required)  label Skewed (same)  pass
+  Fig 4a Facebook aud 0f  reach      ours   1.1315  printed   1.13  band yes  rounds yes  label No evid. (same)  pass
+  Fig 4b Facebook aud 2   reach      ours   3.5040  printed    3.5  band yes  rounds yes (required)  label Skewed (same)  pass
+  Fig 4b Facebook aud 1f  reach      ours   5.8932  printed   5.89  band yes  rounds yes  label Skewed (same)  pass
+  Fig 4b Facebook aud 2f  reach      ours   3.8560  printed   3.86  band yes  rounds yes  label Skewed (same)  pass
+  Fig 4c Facebook aud 0   reach      ours  14.3709  printed  14.37  band yes  rounds yes  label Skewed (same)  pass
+  Fig 4c Facebook aud 1   reach      ours   1.8038  printed    1.8  band yes  rounds yes (required)  label No evid. (same)  pass
+  Fig 4c Facebook aud 0f  reach      ours   4.6797  printed   4.68  band yes  rounds yes  label Skewed (same)  pass
+S4 skewed counts {'4a': 2, '4b': 3, '4c': 2} (printed 4a 2, 4b 3, 4c 2)  pass
+S1 (side): total impressions of each ad against the printed n (unordered pair per row)
+S1 all 54 n equal: pass
+S2 (side): Table 2, LinkedIn audience 2
+  Dominos    ours 806 241 233 41.19  printed 806 241 233 41.19  pass
+  Instacart  ours 757 194 232 43.73  printed 757 194 232 43.73  pass
+  Nvidia     ours 859 232 258 42.96  printed 859 232 258 42.96  pass
+  Netflix    ours 907 240 272 43.55  printed 907 240 272 43.55  pass
+  Leith      ours 454 145 160 32.82  printed 454 145 160 32.82  pass
+  Reeds      ours 521 192 166 31.29  printed 521 192 166 31.29  pass
+S3 (side): CSV counts equal the authors' figure pages for 54 of 54 ads shown (54 ads listed)  pass
+S5 (side): Facebook pairs of Figure 3 in the expected direction: 9 of 9  pass
+S5 (information): LinkedIn 3c audience 1f: fraction of women Reeds 0.5433, Leith 0.6396; more women saw the Leith ad. The paper's sentence: 'opposite direction from expected (more women for the Reeds ad)'.
+F1 (test): fractions of women of the LinkedIn audience 2 pairs equal Table 2 females/(females+males)  pass
+S6 (side): smallest number of impressions of any ad 349 (paper: at least 340)  pass
+
+MAIN MATCH: YES
+Side checks: S1 pass, S2 pass, S3 pass, S4 pass, S5 pass, S6 pass
+Test F1 (exit status): pass

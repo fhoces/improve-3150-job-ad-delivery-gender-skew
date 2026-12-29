@@ -1,0 +1,6 @@
+__pycache__/
+*.pdf
+*.zip
+out/ads.tsv
+out/figure_pages_vs_csv.tsv
+out/figures3and4.tsv
