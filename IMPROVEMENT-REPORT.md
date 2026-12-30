@@ -5,8 +5,8 @@
 | Study | Auditing for Discrimination in Algorithms Delivering Job Ads |
 | Authors | Basileal Imana, Aleksandra Korolova and John Heidemann, 2021 |
 | Version used | arXiv 2104.04502v1, the text of the paper at The Web Conference 2021 (https://doi.org/10.1145/3442381.3450077) |
-| Census score before | 4 of 7: code not published; the authors posted how many women and men saw each ad, and no code |
-| Census score after | 6 of 7 (proposed): the paper's test, written by the census project, runs on the authors' posted counts and gives all 18 Z values of Figure 3; mark "our code on the authors' processed data" |
+| Census score before | 3 of 6: code not published; the authors posted how many women and men saw each ad, and no code |
+| Census score after | 5 of 6 (proposed): the paper's test, written by the census project, runs on the authors' posted counts and gives all 18 Z values of Figure 3; mark "our code on the authors' processed data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5 (build, and a second check by a new agent), under the census project's improvement protocol |
 | Cost | 4.09 dollars at API list prices: 1.98 for the searches, the code and its checks and 2.11 for the second check and this repository |
