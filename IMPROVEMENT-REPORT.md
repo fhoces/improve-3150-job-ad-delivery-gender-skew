@@ -59,3 +59,7 @@ Python 3 (3.11 used), standard library only.
 - `code/`: `run_all.py` (driver), `package.py` (reads the archive and the README's ids), `skew.py` (fraction and Z), `settings.py` (switches).
 - `test/`: printed targets of Figures 3 and 4 and Table 2, `check.py` (the checks, with test F1 on the fractions), `planted.py`.
 - `out/`: results and checks. `log/frozen.txt`: choices and rule written before the run. `inputs/SOURCES.tsv`: where the data come from.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
